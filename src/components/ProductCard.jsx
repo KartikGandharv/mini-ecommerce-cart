@@ -2,7 +2,8 @@ function ProductCard({ product, addToCart }) {
   return (
     <div className="card">
       <h4>{product.title}</h4>
-      <p>₹ {product.price}</p>
+      <p><strong>₹ {product.price}</strong></p>
+
       <p>{product.category}</p>
       <p>{product.stock > 0 ? "In Stock" : "Out of Stock"}</p>
 
